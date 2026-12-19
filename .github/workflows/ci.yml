@@ -1,0 +1,17 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test-and-bench:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Run SQNR & VLM unit tests
+        run: cargo test --release
+      - name: Run VLM micro-inference & roofline benchmark
+        run: cargo run --release -- all
