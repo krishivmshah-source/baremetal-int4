@@ -1,0 +1,9 @@
+[package]
+name = "baremetal-int4"
+version = "0.1.0"
+edition = "2021"
+description = "Zero-dependency 4-bit Activation-Aware (Q4_AWQ) quantized Vision-Language micro-inference runner and hardware roofline profiler in pure std Rust."
+license = "MIT"
+repository = "https://github.com/krishivmshah-source/baremetal-int4"
+
+[dependencies]
